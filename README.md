@@ -31,9 +31,4 @@
     </a>
   </p>
 
-  <!-- <!-- 6. 当前学习状态徽章 -->
-  <p>
-    <img src="https://img.shields.io/badge/Currently%20Learning-Microsoft%20Fabric%20(DP--700)-0F766E?style=flat-square" alt="Currently Learning" />
-  </p> -->
-
 </div>
