@@ -23,7 +23,7 @@
     <a href="https://joysa-portfolio.vercel.app/">
       <img src="https://img.shields.io/badge/PORTFOLIO-141413?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-    <a href="[linkedin/shenao-y](https://www.linkedin.com/in/shenao-y/)">
+    <a href="https://www.linkedin.com/in/shenao-y/">
       <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:shenaoyang@gmail.com">
