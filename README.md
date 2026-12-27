@@ -23,7 +23,7 @@
     <a href="https://joysa-portfolio.vercel.app/">
       <img src="https://img.shields.io/badge/PORTFOLIO-141413?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-    <a href="https://www.linkedin.com/in/你的LinkedIn后缀/">
+    <a href="[linkedin/shenao-y](https://www.linkedin.com/in/shenao-y/)">
       <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:shenaoyang@gmail.com">
@@ -31,9 +31,9 @@
     </a>
   </p>
 
-  <!-- 6. 当前学习状态徽章 -->
+  <!-- <!-- 6. 当前学习状态徽章 -->
   <p>
     <img src="https://img.shields.io/badge/Currently%20Learning-Microsoft%20Fabric%20(DP--700)-0F766E?style=flat-square" alt="Currently Learning" />
-  </p>
+  </p> -->
 
 </div>
